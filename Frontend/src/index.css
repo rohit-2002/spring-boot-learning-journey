@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0f1117;
+  --color-surface: #1a1d27;
+  --color-surface2: #22263a;
+  --color-border: #2e3250;
+  --color-accent: #6c63ff;
+  --color-accent-hover: #5a52e0;
+  --color-danger: #ff4d6d;
+  --color-success: #22c55e;
+  --color-muted: #8892a4;
+}
+
+:root {
+  --bg-app: #f8fafc;
+  --text-app: #0f172a;
+  --text-muted: #64748b;
+  --bg-card: #ffffff;
+  --border-card: rgba(0, 0, 0, 0.08);
+  --bg-nav: rgba(255, 255, 255, 0.8);
+  --bg-blob: rgba(99, 102, 241, 0.1);
+}
+
+:root.dark {
+  --bg-app: #020617;
+  --text-app: #f1f5f9;
+  --text-muted: #94a3b8;
+  --bg-card: rgba(255, 255, 255, 0.05);
+  --border-card: rgba(255, 255, 255, 0.1);
+  --bg-nav: rgba(15, 23, 42, 0.8);
+  --bg-blob: rgba(99, 102, 241, 0.15);
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-app);
+  font-family: "Inter", system-ui, sans-serif;
+  transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  margin: 0;
+}
+
+* {
+  transition: border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
