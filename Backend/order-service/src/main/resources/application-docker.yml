@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres-order:5432/orderdb
+    username: order_user
+    password: order_pass
+
+  cloud:
+    consul:
+      host: consul
+      port: 8500

@@ -1,0 +1,40 @@
+# Gradle
+.gradle/
+**/build/
+build/
+out/
+
+# IDE
+.idea/
+.vscode/
+**/.idea/
+**/.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Node
+node_modules/
+**/node_modules/
+frontend/dist/
+**/dist/
+
+# OS
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Tools
+.tools/
+.sixth/
+.kombai/
+
+# Docker
+*.jar
+
+# Compiled output
+bin/
+**/bin/

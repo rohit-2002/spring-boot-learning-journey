@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres-inventory:5432/inventorydb
+    username: inventory_user
+    password: inventory_pass
+
+  cloud:
+    consul:
+      host: consul
+      port: 8500

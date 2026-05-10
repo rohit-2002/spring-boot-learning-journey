@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres-product:5432/productdb
+    username: product_user
+    password: product_pass
+
+  cloud:
+    consul:
+      host: consul
+      port: 8500
